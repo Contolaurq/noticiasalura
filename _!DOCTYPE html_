@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Flashcards</title>
+</head>
+<body>
+
+    <header>
+        <h1>Projeto Flashcards</h1>
+        <nav>
+            <a href="#">Início</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Descubra a Verdade</h2>
+        
+        <article>
+            
+            <div class="flashcard falso">
+                <img src="https://s2.glbimg.com/ykgNdBJI6Jratgfmny5LSPj2fi0=/e.glbimg.com/og/ed/f/original/2022/09/19/640px-osiris_mars_true_color.jpg" alt="Boato de Marte">
+                <p>"Urgente! Hoje à noite, o planeta Marte estará tão próximo da Terra que parecerá do mesmo tamanho da Lua Cheia no céu. Este fenômeno é raríssimo e só acontecerá novamente daqui a milhares de anos. Não perca a chance de ver dois satélites brilhantes no céu!".</p>
+            </div>
+
+            <div class="flashcard verdadeiro">
+                <img src="https://conteudo.imguol.com.br/c/parceiros/2d/2021/02/23/nasa-afirma-que-alguns-organismos-terrestres-podem-sobreviver-temporariamente-em-marte-1614085092706_v2_900x506.jpg.webp" alt="Boato de Marte">
+                <p>ato: Isso é um mito que circula na internet há anos. Embora Marte passe por períodos de maior proximidade com a Terra (chamados de oposição), ele está a milhões de quilômetros de distância. Mesmo no seu ponto mais próximo, ele aparece no céu noturno apenas como um ponto avermelhado brilhante, muito menor do que a Lua.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por: [Laura]</p>
+    </footer>
+
+</body>
+</html>
